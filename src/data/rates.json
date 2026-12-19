@@ -1,0 +1,67 @@
+{
+  "asOf": "2026-12-14",
+  "source": "Bangladesh Bank T-Bill auction 14 Dec 2026; scheduled-bank deposit and lending charts for Oct 2026; bank product pages checked Dec 2026",
+  "tbills": {
+    "d91": 9.0998,
+    "d182": 9.1,
+    "d364": 9.15,
+    "auctionDate": "2026-12-14"
+  },
+  "banks": [
+    {
+      "id": "brac",
+      "name": "BRAC Bank",
+      "fdr": { "m3": 7.75, "m6": 8.0, "y1": 8.0, "y3": 8.0, "y5": 8.0 },
+      "dps": { "y3": 8.5, "y5": 8.75 },
+      "loans": {
+        "personal": { "rate": 11.72, "processingFeePercent": 1.0, "maxTenureMonths": 60 },
+        "home": { "rate": 11.22, "processingFeePercent": 0.5, "maxTenureMonths": 300 },
+        "car": { "rate": 11.5, "processingFeePercent": 1.0, "maxTenureMonths": 72 }
+      }
+    },
+    {
+      "id": "city",
+      "name": "City Bank",
+      "fdr": { "m3": 7.8, "m6": 7.8, "y1": 7.68, "y3": 7.59, "y5": 7.59 },
+      "dps": { "y3": 8.25, "y5": 8.5 },
+      "loans": {
+        "personal": { "rate": 12.5, "processingFeePercent": 1.0, "maxTenureMonths": 60 },
+        "home": { "rate": 12.5, "processingFeePercent": 0.5, "maxTenureMonths": 240 },
+        "car": { "rate": 12.0, "processingFeePercent": 1.0, "maxTenureMonths": 72 }
+      }
+    },
+    {
+      "id": "dbbl",
+      "name": "Dutch-Bangla Bank",
+      "fdr": { "m3": 7.0, "m6": 7.1, "y1": 7.2, "y3": 7.2, "y5": 7.2 },
+      "dps": { "y3": 9.5, "y5": 9.5 },
+      "loans": {
+        "personal": { "rate": 12.0, "processingFeePercent": 1.0, "maxTenureMonths": 60 },
+        "home": { "rate": 11.5, "processingFeePercent": 0.5, "maxTenureMonths": 240 },
+        "car": { "rate": 11.75, "processingFeePercent": 1.0, "maxTenureMonths": 60 }
+      }
+    },
+    {
+      "id": "ebl",
+      "name": "Eastern Bank",
+      "fdr": { "m3": 7.5, "m6": 7.62, "y1": 7.75, "y3": 7.75, "y5": 7.5 },
+      "dps": { "y3": 8.4, "y5": 8.6 },
+      "loans": {
+        "personal": { "rate": 12.25, "processingFeePercent": 1.0, "maxTenureMonths": 60 },
+        "home": { "rate": 11.75, "processingFeePercent": 0.5, "maxTenureMonths": 300 },
+        "car": { "rate": 12.0, "processingFeePercent": 1.0, "maxTenureMonths": 72 }
+      }
+    },
+    {
+      "id": "pubali",
+      "name": "Pubali Bank",
+      "fdr": { "m3": 7.75, "m6": 8.0, "y1": 8.25, "y3": 8.25, "y5": 8.0 },
+      "dps": { "y3": 8.6, "y5": 8.85 },
+      "loans": {
+        "personal": { "rate": 12.0, "processingFeePercent": 1.0, "maxTenureMonths": 60 },
+        "home": { "rate": 11.5, "processingFeePercent": 0.75, "maxTenureMonths": 240 },
+        "car": { "rate": 11.75, "processingFeePercent": 1.0, "maxTenureMonths": 60 }
+      }
+    }
+  ]
+}

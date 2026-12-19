@@ -1,3 +1,4 @@
+export type TenureKey = "3M" | "6M" | "1Y" | "3Y" | "5Y";
 export type FdrCompounding = "quarterly" | "simple";
 export type TBillTenorDays = 91 | 182 | 364;
 export type ShanchaypatraHoldYears = 1 | 2 | 3 | 4 | 5;

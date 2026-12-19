@@ -1,0 +1,66 @@
+{
+  "asOf": "2026-12-17",
+  "source": "DSE day-end prices for 17 Dec 2026",
+  "stocks": [
+    {
+      "ticker": "GP",
+      "companyName": "Grameenphone Ltd.",
+      "sector": "Telecommunication",
+      "ltp": 233.2,
+      "ycp": 232.6,
+      "changePercent": 0.26,
+      "volume": 66392,
+      "circuitUpper": 256.52,
+      "circuitLower": 209.88,
+      "dividendYield": 8.19
+    },
+    {
+      "ticker": "SQURPHARMA",
+      "companyName": "Square Pharmaceuticals PLC.",
+      "sector": "Pharmaceuticals & Chemicals",
+      "ltp": 211.9,
+      "ycp": 212.2,
+      "changePercent": -0.14,
+      "volume": 225945,
+      "circuitUpper": 233.09,
+      "circuitLower": 190.71,
+      "dividendYield": 5.83
+    },
+    {
+      "ticker": "BATBC",
+      "companyName": "British American Tobacco Bangladesh Company Limited",
+      "sector": "Food & Allied",
+      "ltp": 178.5,
+      "ycp": 181.7,
+      "changePercent": -1.76,
+      "volume": 108156,
+      "circuitUpper": 196.35,
+      "circuitLower": 160.65,
+      "dividendYield": 1.29
+    },
+    {
+      "ticker": "BRACBANK",
+      "companyName": "BRAC Bank PLC.",
+      "sector": "Bank",
+      "ltp": 67.5,
+      "ycp": 68.4,
+      "changePercent": -1.32,
+      "volume": 2322696,
+      "circuitUpper": 74.25,
+      "circuitLower": 60.75,
+      "dividendYield": 2.31
+    },
+    {
+      "ticker": "ROBI",
+      "companyName": "Robi Axiata PLC.",
+      "sector": "Telecommunication",
+      "ltp": 31.2,
+      "ycp": 31.5,
+      "changePercent": -0.95,
+      "volume": 1768423,
+      "circuitUpper": 34.32,
+      "circuitLower": 28.08,
+      "dividendYield": 5.82
+    }
+  ]
+}
