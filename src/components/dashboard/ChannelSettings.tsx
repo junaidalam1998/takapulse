@@ -115,7 +115,7 @@ export function ChannelSettings({ userId, email }: ChannelSettingsProps) {
               <a className="text-emerald-700 underline" href={telegramLink} target="_blank" rel="noreferrer">
                 @TakaPulseBot
               </a>
-              . Send /start, then paste the chat ID the bot replies with.
+              . Tap Start so the bot can save this chat ID automatically.
             </p>
           </div>
           <div className="flex items-center justify-between gap-3">
