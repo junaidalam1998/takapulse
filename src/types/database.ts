@@ -48,6 +48,24 @@ export interface ProfileUpdate {
   daily_digest_enabled?: boolean;
 }
 
+export interface DailyReportRow {
+  report_date: string;
+  dsex_index: number;
+  dsex_change: number;
+  total_turnover_cr: number;
+  summary_json: unknown;
+  created_at: string | null;
+}
+
+export interface MacroRateRow {
+  id: number;
+  tbill_91d: number;
+  tbill_182d: number;
+  tbill_364d: number;
+  avg_bank_fdr: number;
+  effective_date: string;
+}
+
 export interface UserAlertInsert {
   user_id: string;
   ticker: string;

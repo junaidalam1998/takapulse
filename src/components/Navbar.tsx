@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { href: "/calculators", label: "Compare & Plan" },
   { href: "/dashboard", label: "Watchlist" },
   { href: "/digest", label: "Daily Digest" },
-  { href: "/calculators?tab=rates", label: "Rates" },
+  { href: "/rates", label: "Rates" },
 ] as const;
 
 export function Navbar() {
@@ -44,10 +44,7 @@ export function Navbar() {
         <div className="flex min-w-0 items-center gap-2">
           <nav className="flex items-center gap-1 overflow-x-auto text-sm">
             {NAV_LINKS.map((link) => {
-              const active =
-                link.href === "/calculators"
-                  ? pathname === "/calculators"
-                  : pathname === link.href.split("?")[0] && link.href !== "/calculators?tab=rates";
+              const active = pathname === link.href;
               return (
                 <Link
                   key={link.href}

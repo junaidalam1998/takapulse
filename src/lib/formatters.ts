@@ -24,6 +24,21 @@ export function formatLtp(price: number): string {
   return formatBdt(price, { decimals: 2 });
 }
 
+export function formatIndex(value: number): string {
+  return formatEnIn(value, 2);
+}
+
+export function formatSigned(value: number, decimals: 0 | 2 = 2): string {
+  const formatted = formatEnIn(Math.abs(value), decimals);
+  if (value > 0) {
+    return `+${formatted}`;
+  }
+  if (value < 0) {
+    return `-${formatted}`;
+  }
+  return formatted;
+}
+
 function escapeCsvCell(cell: CsvCell): string {
   const raw = cell === null ? "" : String(cell);
   if (/[",\n\r]/.test(raw)) {

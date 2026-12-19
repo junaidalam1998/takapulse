@@ -1,0 +1,21 @@
+name: Daily Digest
+
+on:
+  schedule:
+    # Sun–Thu, 09:00 UTC = 3:00 PM BST
+    - cron: "0 9 * * 0-4"
+  workflow_dispatch:
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Build and send the 3:00 PM market digest
+        env:
+          NEXT_PUBLIC_APP_URL: ${{ secrets.NEXT_PUBLIC_APP_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            "${NEXT_PUBLIC_APP_URL%/}/api/cron/daily-digest"

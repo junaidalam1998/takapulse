@@ -31,6 +31,15 @@ export function isDseMarketOpen(now: Date): boolean {
   return tradingDay && minutes >= 10 * 60 && minutes <= 14 * 60 + 30;
 }
 
+export function dhakaDateIso(now: Date): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: DHAKA,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);
+}
+
 export function isFeedStale(
   updatedAt: string | null,
   now: Date,

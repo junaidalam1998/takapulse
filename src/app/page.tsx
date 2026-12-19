@@ -22,7 +22,7 @@ export default function HomePage() {
           Open calculators
         </Link>
         <Link
-          href="/calculators?tab=rates"
+          href="/rates"
           className={cn(buttonVariants({ variant: "outline", size: "lg" }))}
         >
           Browse rates
